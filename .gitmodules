@@ -1,0 +1,15 @@
+[submodule "modules/auth"]
+	path = modules/auth
+	url = git@github.com:ConstructAnalysis/auth.git
+[submodule "modules/input"]
+	path = modules/input
+	url = git@github.com:ConstructAnalysis/input.git
+[submodule "modules/output"]
+	path = modules/output
+	url = git@github.com:ConstructAnalysis/output.git
+[submodule "modules/python"]
+	path = modules/python
+	url = git@github.com:ConstructAnalysis/python.git
+[submodule "modules/front"]
+	path = modules/front
+	url = git@github.com:ConstructAnalysis/front.git
