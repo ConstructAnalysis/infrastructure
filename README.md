@@ -28,7 +28,7 @@ infrastructure/
 Клонируйте Infrastructure вместе со всеми submodules:
 
 ```bash
-git clone --recurse-submodules <INFRA_REPO_URL> infrastructure
+git clone --recurse-submodules git@github.com:ConstructAnalysis/infrastructure.git infrastructure
 cd infrastructure
 ```
 
